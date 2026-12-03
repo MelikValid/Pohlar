@@ -1,0 +1,19 @@
+{
+  "name": "pohlar",
+  "version": "1.0.0",
+  "description": "Pohlar Discord Bot",
+  "main": "pohlar.js",
+  "type": "commonjs",
+  "scripts": {
+    "deploy": "node pohlar.js deploy",
+    "start": "node pohlar.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "pg": "^8.12.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
